@@ -1,0 +1,23 @@
+{
+    "name": "sound-monitor-backend",
+    "version": "1.0.0",
+    "description": "Backend API for IoT Sound Level Monitoring System",
+    "main": "index.js",
+    "scripts": {
+        "dev": "vercel dev"
+    },
+    "keywords": [
+        "iot",
+        "sound-monitoring",
+        "api",
+        "serverless"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@supabase/supabase-js": "^2.39.0"
+    },
+    "devDependencies": {
+        "vercel": "^33.0.0"
+    }
+}
